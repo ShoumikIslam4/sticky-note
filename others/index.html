@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body class="bg-slate-900 flex justify-center items-start">
+    <div
+      class="flex mt-10 flex-col bg-white p-3 w-90 items-center shadow-lg rounded-md"
+    >
+      <h1 class="font-bold text-3xl my-4">Todo App</h1>
+
+      <div class="flex items-center">
+        <input
+          id="todoInput"
+          type="text"
+          placeholder="Add your new todo"
+          class="border border-gray-300 p-2 w-60 rounded-sm"
+        />
+        <span
+          id="addBtn"
+          class="material-symbols-outlined bg-blue-700 p-[5px] ml-1 rounded-sm text-white hover:bg-blue-800"
+          >add</span
+        >
+      </div>
+
+      <section id="todoContainer"></section>
+
+      <div class="flex items-center gap-8 mt-8">
+        <p id="todoCountText" class="text-sm">You have 4 pending task</p>
+        <button
+          id="clearAllBtn"
+          class="bg-blue-700 p-2 text-white px-2 rounded-sm hover:bg-gray-600"
+        >
+          Clear all
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

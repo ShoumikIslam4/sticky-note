@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+    <title>Sticky-notes</title>
+</head>
+<body class="min-h-screen flex justify-center">
+    <!-- outer content area-->
+   <main class="w-full mt-10">
+    <section class="flex justify-center">
+        <h1 class="font-bold text-2xl">STICKY NOTES</h1>
+    </section>
+
+    <!-- input section start -->
+    <section class="mt-12">
+        <div class="w-135 mx-auto flex items-center">
+            <input id="todoInput" type="text" placeholder="What do you want to do ?" class="border border-gray-200 bg-gray-100 rounded-l-md w-119 p-3 px-3">
+            <div id="addBtn" class="w-16 py-3 rounded-r-md text-center cursor-pointer bg-[#6c63ff]">
+                <i class="fa-solid fa-plus text-white text-2xl "></i>
+            </div>
+        </div>
+    </section>
+    <!-- input section end -->
+
+    <!-- list item section start -->
+    <section id="todoContainer" class="w-135 mx-auto space-y-5  mt-10">
+        
+    </section>
+    <!-- list item section end -->
+
+    <section class="mx-auto w-150 flex justify-between fixed bottom-14 right-10 md:bottom-15 md:right-90 bg-white">
+        <p id="counter" class=" text-xl">You have 0 pending task</p>
+        <button id="clearAllBtn" class="bg-[#6c63ff] p-2 cursor-pointer font-semibold text-white rounded-md px-4">Clear all</button>
+    </section>
+   </main>
+
+   <script src="./script.js"></script>
+</body>
+</html>
